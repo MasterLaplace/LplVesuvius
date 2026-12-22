@@ -20,7 +20,7 @@ dependencies = [
 [project.optional-dependencies]
 ink = [
     "torch>=2.0",
-    "transformers>=4.46,<5",
+    "transformers>=4.46,<6",
     "timesformer-pytorch>=0.4",
 ]
 # scipy: for the RESEARCH code the parity tests import as their oracle; the program itself does not import it.
